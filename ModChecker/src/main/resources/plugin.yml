@@ -1,0 +1,13 @@
+name: ModChecker
+main: me.yourname.modchecker.ModCheckerPlugin
+version: 1.0
+api-version: 1.21
+author: YourName
+commands:
+  checkmods:
+    description: Xem các mod đã phát hiện
+    usage: /checkmods [player]
+permissions:
+  modchecker.use:
+    description: Cho phép dùng lệnh /checkmods
+    default: op
